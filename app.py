@@ -1,4 +1,4 @@
 print("Welcome to my Python program!")
-hours = input("How many hours did you study today? ")
-hours = float(hours)
-weekly_hours = hours * 7
+savings = input("How many dollars did you save today? ")
+savings = float(savings)
+weekly_savings = savings * 7
